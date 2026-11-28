@@ -64,7 +64,7 @@ Create a Google OAuth client and add it as a Social Application in the Django ad
 ## Security notes
 
 - This is a **prototype**, deployed temporarily for testing. Do not host it as-is.
-- `SECRET_KEY` and `DEBUG` are read from `DJANGO_SECRET_KEY` and `DJANGO_DEBUG`, with development-only defaults. A development key was previously committed to this public repository; it is no longer used, but treat it as compromised if the app was ever deployed.
+- `SECRET_KEY` and `DEBUG` are read from `DJANGO_SECRET_KEY` and `DJANGO_DEBUG`, with development-only defaults. A development key was previously committed and has been removed from the repository history; if the app was ever deployed with it, treat it as compromised and rotate it.
 - `POSTGRESQL_PASSWORD` is already read from the environment.
 
 ## License
