@@ -4,8 +4,8 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-django = "*"
-django-allauth = {extras = ["socialaccount"], version = "*"}
+django = "~=5.2"
+django-allauth = {extras = ["socialaccount"], version = "~=65.0"}
 psycopg2-binary = "*"
 
 [dev-packages]
